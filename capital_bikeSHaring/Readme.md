@@ -92,10 +92,12 @@ This indicates that the service was used predominantly by registered customers.
 
 Seasonal analysis revealed differences in rental activity:
 
-- Spring recorded the lowest average demand.
-- Summer experienced higher demand.
-- Autumn recorded the highest average demand.
-- Winter experienced a decline compared with autumn.
+- Winter recorded the lowest average demand.
+- Spring experienced much higher demand.
+- Summer recorded the highest average demand.
+- Autumn experienced a decline compared with summer.
+
+Season codes 1 to 4 are read here as winter, spring, summer and autumn, based on the record dates (code 1 runs from late December to March). The dataset's own notes label code 1 as spring.
 
 This suggests that seasonal conditions are relevant to bike-sharing demand.
 
